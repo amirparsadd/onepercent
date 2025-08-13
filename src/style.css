@@ -1,0 +1,158 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --primary: #3dbc6e;
+  --secondary: #46c8cf;
+}
+
+body {
+  font-family: 'Courier New', Courier, monospace;
+  background-color: #303030;
+  color: var(--primary)
+}
+
+header {
+  position: sticky;
+  top: 0;
+  left: 0;
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  background-color: #292929;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  gap: 0.2rem;
+}
+
+.info {
+  min-height: 12rem;
+  background-color: #292929;
+  margin-bottom: 1rem;
+  padding: 0 1rem;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  border-bottom-right-radius: 1rem;
+  border-bottom-left-radius: 1rem;
+}
+
+.task-info {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: var(--secondary);
+  font-size: 10pt;
+}
+
+.tasks {
+  margin: 1rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  background-color: #292929;
+}
+
+button {
+  background-color: var(--secondary);
+  width: 100%;
+  display: block;
+  border-radius: 1rem;
+  padding: 1rem;
+  margin-bottom: 0.25rem;
+  cursor: pointer;
+  border: none;
+}
+
+button:hover {
+  opacity: 90%;
+}
+
+li {
+  list-style-type: none;
+}
+
+.create-task input {
+  display: block;
+  width: 100%;
+  background-color: #ead4d4;
+  min-height: 2rem;
+  border: none;
+  margin-bottom: 0.5rem;
+  border-radius: 0.25rem;
+  padding: 0.1rem;
+}
+
+.level-display {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.level-display-text {
+  color: var(--secondary)
+}
+
+.level-progress-wrapper {
+  display: block;
+  width: 8rem;
+  height: 8rem;
+  border-radius: 50%;
+  transform: rotate(180deg);
+  overflow: hidden;
+}
+
+.level-progress-full {
+  display: block;
+  position: relative;
+  top: 0%;
+  width: 8rem;
+  height: 8rem;
+  background-color: #454545;
+  border-radius: 50%;
+}
+
+.level-progress-inner {
+  display: block;
+  position: relative;
+  top: -100%;
+  width: 100%;
+  background-color: var(--primary);
+  border-radius: 45%;
+}
+
+.date-text {
+  opacity: 50%;
+  width: 100%;
+  font-size: 10pt;
+}
+
+.tasks-list li {
+  margin: 0.5rem;
+  padding: 0.75rem;
+  background: #454545;
+  border-radius: 0.5rem;
+}
+
+.task-control {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+a:link {
+  color: var(--secondary);
+}

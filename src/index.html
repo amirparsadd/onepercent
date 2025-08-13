@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One Percent</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>One Percent</h1>
+  </header>
+  <main>
+    <div class="info">
+      <p class="date-text" id="dateText">
+        ?
+      </p>
+      <div class="level-display">
+        <p class="level-display-text" id="levelDisplayText">
+          Level ? - ?% Complete (?XP left)
+        </p>
+        <div class="level-progress-wrapper">
+          <div class="level-progress-full"></div>
+          <div class="level-progress-inner" id="progressInnerCircle"></div>
+        </div>
+      </div>
+      <div class="task-info">
+        <p id="tasksAvailable">? Tasks Available</p>
+        <p id="xpToBeBetter">?XP To Be 1% Better</p>
+      </div>
+    </div>
+    <div class="tasks">
+      <form class="create-task" id="createTaskForm">
+        <h2>Create Task</h2>
+        <label for="title">Task title</label>
+        <input required type="text" name="title" id="title">
+        <label for="xp">Task XP</label>
+        <input required type="number" min="0" max="100" name="xp" id="xp">
+        <button type="submit">Create</button>
+      </form>
+      <hr>
+      <ul class="tasks-list" id="tasksList"></ul>
+    </div>
+  </main>
+  <footer>
+    Made By <a href="https://t.me/amirparsab90">Amirparsa</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
